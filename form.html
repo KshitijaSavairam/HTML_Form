@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form</title>
+</head>
+<body>
+    
+    <form action="" style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+        <fieldset>
+            <legend>My Form</legend>
+
+            <h3 style="color: crimson;">Personal Details</h3>
+
+            <!-- name input -->
+             <label for="name">Name : </label>
+             <input type="text" name="name" id="name">
+
+             <br><br>
+
+            <!-- password input -->
+             <label for="password">Password : </label>
+             <input type="password" name="password" id="password">
+
+             <br><br>
+
+            <!-- email input -->
+             <label for="email">Email ID : </label>
+             <input type="email" name="email" id="email">
+
+             <br><br>
+
+            <!-- radio button input -->
+             <label for="gender">Gender : </label>
+             <label for="male">Male</label>
+             <input type="radio" name="gender" id="male">
+             <label for="female">Female</label>
+             <input type="radio" name="gender" id="female">
+
+             <br><br>
+
+            <!-- Contact number input -->
+             <label for="contact">Contact : </label>
+             <input type="tel" name="contact" id="contact">
+
+            <br><br>
+
+            <h3 style="color: crimson;">Educational Qualification</h3>
+            <!-- select option input -->
+            <label for="degree">Degree : </label>
+            <select name="" id="">
+                <option value="">---Select---</option>
+                <option value="bachelor">Bachelor Degree</option>
+                <option value="masters">Masters Degree</option>
+            </select>
+
+            <br><br>
+
+            <!-- checkbox input-->
+             <label for="checkbox">Hobbies : </label>
+             <input type="checkbox" name="chess" id="chess">
+             <label for="chess">Playing chess</label>
+             <input type="checkbox" name="books" id="books">
+             <label for="books">Reading Books</label>
+
+             <br><br>
+
+            <!-- textarea input -->
+             <label for="address">Address : </label> <br>
+             <textarea name="" id="" rows="6" cols="50"></textarea>
+
+             <br><br>
+            
+            <!-- submit button -->
+             <button type="submit" style="background-color: crimson; border: none;
+             padding: 10px 30px; color: white; font-weight: 600; border-radius: 5px;">SUBMIT</button>
+        </fieldset>
+    </form>
+
+</body>
+</html>
